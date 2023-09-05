@@ -1,6 +1,6 @@
 Welcome to the FlightBookingPortal wiki!
 
-Project Setup
+_**Project Setup**_
 
 1.Install .NET SDK: Download and install the latest [.NET SDK](https://dotnet.microsoft.com/download/dotnet) for ASP.NET Core development.
 2.Node.js and npm: Install [Node.js](https://nodejs.org/) and [npm](https://www.npmjs.com/), which are required for Angular development.
