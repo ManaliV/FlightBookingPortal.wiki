@@ -7,11 +7,16 @@ _**Project Setup**_
 3.Angular CLI: Install the Angular CLI globally by running **npm install -g @angular/cli** in your terminal.
 4.Install Docker Desktop
 
-Create Asp.Net Core Backend Project
+**Create Asp.Net Core Backend Project**
 dotnet new webapi -n FlightBookingBackend
 
-Create Angular Front end
+**Create Angular Front end**
 ng new ClientApp --directory ./ClientApp
+
+Add a DockerFile, Start Docker Desktop
+
+**Docker Build**
+docker build -t flightbookingbackend .
 
 
 
