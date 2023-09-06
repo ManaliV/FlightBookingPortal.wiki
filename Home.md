@@ -18,7 +18,7 @@ Add a DockerFile, Start Docker Desktop
 **Docker Build**
 docker build -t flightbookingbackend .
 
-Docker run
+**Docker run**
 docker run -p 5000:5000 -td flightbookingbackend
 
 
